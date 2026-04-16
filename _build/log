@@ -1,0 +1,20 @@
+# dune exec ./starter/main.exe
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /Users/afmsubscribe/.cache/dune/db
+# Workspace root:
+# /Users/afmsubscribe/Desktop/CS_336_Github/program-analysis-bootcamp-student
+# Auto-detected concurrency: 8
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ /Users/afmsubscribe/.opam/cs3110-2026sp/bin/ocamlc.opt -config > /var/folders/7c/hk987hrn3sl9_9jp3szfc71m0000gn/T/dune_c4b03f_output
+$ (cd _build/default && /Users/afmsubscribe/.opam/cs3110-2026sp/bin/ocamlc.opt -w @1..3@5..28@30..39@43@46..47@49..57@61..62-40 -strict-sequence -strict-formats -short-paths -keep-locs -g -bin-annot -bin-annot-occurrences -I modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/byte -no-alias-deps -opaque -o modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/byte/dune__exe__Main.cmi -c -intf modules/module0-warmup/exercises/collections-and-records/starter/main.mli)
+$ (cd _build/default && /Users/afmsubscribe/.opam/cs3110-2026sp/bin/ocamlopt.opt -w @1..3@5..28@30..39@43@46..47@49..57@61..62-40 -strict-sequence -strict-formats -short-paths -keep-locs -g -I modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/byte -I modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/native -cmi-file modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/byte/dune__exe__Main.cmi -no-alias-deps -opaque -o modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/native/dune__exe__Main.cmx -c -impl modules/module0-warmup/exercises/collections-and-records/starter/main.ml)
+$ (cd _build/default && /Users/afmsubscribe/.opam/cs3110-2026sp/bin/ocamlopt.opt -w @1..3@5..28@30..39@43@46..47@49..57@61..62-40 -strict-sequence -strict-formats -short-paths -keep-locs -g -o modules/module0-warmup/exercises/collections-and-records/starter/main.exe modules/module0-warmup/exercises/collections-and-records/starter/.main.eobjs/native/dune__exe__Main.cmx)
